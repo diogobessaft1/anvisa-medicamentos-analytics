@@ -1,0 +1,30 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Dados brutos - baixados por src/ingest.py, nao versionados
+data/raw/
+
+# Banco DuckDB - reconstruido por src/load.py
+data/anvisa.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Ambiente
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operacional / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
